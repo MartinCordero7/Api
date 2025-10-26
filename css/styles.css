@@ -1,0 +1,65 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(180deg,#eef4ff 0%, #f9f9f9 60%);
+  color: #333;
+  margin: 0;
+  padding: 24px;
+}
+h1 {
+  text-align: center;
+  margin-bottom: 16px;
+  color: #07355f;
+}
+#buscador {
+  text-align: center;
+  margin-bottom: 18px;
+}
+input[type="text"] {
+  width: 320px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  transition: box-shadow .12s, border-color .12s;
+}
+input[type="text"]:focus {
+  outline: none;
+  box-shadow: 0 8px 18px rgba(3,102,214,0.08);
+  border-color: #0073e6;
+}
+button {
+  padding: 9px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #0073e6;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+button:hover {
+  background-color: #005bb5;
+  transform: translateY(-1px);
+}
+#resultados {
+  max-width: 900px;
+  margin: 0 auto;
+}
+.articulo {
+  background: #fff;
+  border: 1px solid #e6eefc;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 12px;
+  box-shadow: 0 8px 24px rgba(11,22,40,0.04);
+}
+.articulo h3 {
+  margin: 0 0 8px 0;
+  color: #07355f;
+}
+.articulo a {
+  text-decoration: none;
+  color: #0073e6;
+  font-weight:600;
+}
+.articulo a:hover {
+  text-decoration: underline;
+}
